@@ -1,0 +1,7 @@
+Debug/
+Release/
+*.launch
+.settings/
+*.o
+*.elf
+*.map
