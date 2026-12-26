@@ -87,14 +87,14 @@ Manual and auto mode are refused until you've calibrated, or while there's an ac
 
 ## Testing
 
-We checked each requirement against a verification table (in `docs/`). The e-stop latency, gestures, calibration, saturation fault, fault lockout, command rejection, steady 1 kHz sampling and CPU headroom all passed. The flat-signal (electrode off) fault test wasn't run before the deadline.
+We checked each requirement against a verification table. The e-stop latency, gestures, calibration, saturation fault, fault lockout, command rejection, steady 1 kHz sampling and CPU headroom all passed. The flat-signal (electrode off) fault test wasn't run before the deadline.
 
 ## Things we'd do differently
 
-- Get a PCB made for the front end. The breadboard version picks up a lot of noise when you move the wires
-- Add proper debounce to the e-stop button
-- Check latency for e-stop over multiple presses to keep on track with device safety
-- Run the flat-signal test and tune its timing
+- Get a PCB made for the front end. The breadboard version picks up a lot of noise when you move the wires.
+- Add proper debounce to the e-stop button.
+- Check latency for e-stop over multiple presses to keep on track with device safety.
+- Run the flat-signal test and tune its timing.
 
 ## Team
 
