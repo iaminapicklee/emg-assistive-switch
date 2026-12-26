@@ -91,9 +91,9 @@ We checked each requirement against a verification table (in `docs/`). The e-sto
 
 ## Things we'd do differently
 
-- Get a PCB made for the front end. The breadboard version picks up a lot of noise when you move the wires.
+- Get a PCB made for the front end. The breadboard version picks up a lot of noise when you move the wires
 - Add proper debounce to the e-stop button
-- Check latency for e-stop on oscilloscope
+- Check latency for e-stop over multiple presses to keep on track with device safety
 - Run the flat-signal test and tune its timing
 
 ## Team
